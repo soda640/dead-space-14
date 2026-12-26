@@ -64138,7 +64138,7 @@ entities:
       pos: 45.507942,-27.364006
     - type: Physics
       canCollide: False
-- proto: ClothingMaskMedicalGag
+- proto: PaperPsychiatryIntake
   entities:
   - uid: 2706
     components:
@@ -134098,7 +134098,7 @@ entities:
       pos: 35.71896,1.742558
     - type: Physics
       canCollide: False
-- proto: ShockTherapyPaddles
+- proto: HandheldOscilloscope
   entities:
   - uid: 2708
     components:
